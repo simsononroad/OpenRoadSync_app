@@ -1,0 +1,25 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0",
+  "date": "2026-11-28",
+  "minSdk": 26,
+  "apk": "OpenRoadSync-1.0.apk",
+  "size": 5690258,
+  "sha256": "ac75bf8acd5b6f492583672c07dc6de6ad6a53a9f2de36a730b087d02fc563d3",
+  "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
+  "notes": [
+    "Első kiadás: navigáció OsmAnd-dal, zene, értesítések, hívások, időjárás, 0-100 gyorsulásmérés és saját csempék a motor kijelzőjén",
+    "Új: az app jelzi, ha új verzió érhető el, és egy gombnyomással frissít (főképernyő, értesítés, Beállítások → Névjegy és frissítés)"
+  ],
+  "versions": [
+    {
+      "versionCode": 2,
+      "versionName": "1.0",
+      "date": "2026-11-28",
+      "notes": [
+        "Első kiadás: navigáció OsmAnd-dal, zene, értesítések, hívások, időjárás, 0-100 gyorsulásmérés és saját csempék a motor kijelzőjén",
+        "Új: az app jelzi, ha új verzió érhető el, és egy gombnyomással frissít (főképernyő, értesítés, Beállítások → Névjegy és frissítés)"
+      ]
+    }
+  ]
+}
