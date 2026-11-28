@@ -1,17 +1,26 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0",
+  "versionCode": 3,
+  "versionName": "1.1",
   "date": "2026-11-28",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.0.apk",
-  "size": 5690258,
-  "sha256": "ac75bf8acd5b6f492583672c07dc6de6ad6a53a9f2de36a730b087d02fc563d3",
+  "apk": "OpenRoadSync-1.1.apk",
+  "size": 5701558,
+  "sha256": "b3db12029f9f7c1d9a1b4b7f861b21ce93c08eeec170c17c37e95afa12ea025c",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Első kiadás: navigáció OsmAnd-dal, zene, értesítések, hívások, időjárás, 0-100 gyorsulásmérés és saját csempék a motor kijelzőjén",
-    "Új: az app jelzi, ha új verzió érhető el, és egy gombnyomással frissít (főképernyő, értesítés, Beállítások → Névjegy és frissítés)"
+    "Új: navigáció Google Térképpel is (Beállítások → Navigáció)",
+    "Új: stopper köridőkkel, a motoron ▴ vált a 0-100 és a stopper között"
   ],
   "versions": [
+    {
+      "versionCode": 3,
+      "versionName": "1.1",
+      "date": "2026-11-28",
+      "notes": [
+        "Új: navigáció Google Térképpel is (Beállítások → Navigáció)",
+        "Új: stopper köridőkkel, a motoron ▴ vált a 0-100 és a stopper között"
+      ]
+    },
     {
       "versionCode": 2,
       "versionName": "1.0",
