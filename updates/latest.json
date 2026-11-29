@@ -1,17 +1,28 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1",
-  "date": "2026-11-28",
+  "versionCode": 4,
+  "versionName": "1.2",
+  "date": "2026-11-29",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.1.apk",
-  "size": 5701558,
-  "sha256": "b3db12029f9f7c1d9a1b4b7f861b21ce93c08eeec170c17c37e95afa12ea025c",
+  "apk": "OpenRoadSync-1.2.apk",
+  "size": 5722254,
+  "sha256": "e3a69aa30353f0004dcf6c00b49553075d0865da0ffc3b2e66f8f1bc1993509e",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: navigáció Google Térképpel is (Beállítások → Navigáció)",
+    "Új: a motor menüje személyre szabható (Beállítások → Motor menü)",
+    "Új: navigáció Google Térképpel is",
     "Új: stopper köridőkkel, a motoron ▴ vált a 0-100 és a stopper között"
   ],
   "versions": [
+    {
+      "versionCode": 4,
+      "versionName": "1.2",
+      "date": "2026-11-29",
+      "notes": [
+        "Új: a motor menüje személyre szabható (Beállítások → Motor menü)",
+        "Új: navigáció Google Térképpel is",
+        "Új: stopper köridőkkel, a motoron ▴ vált a 0-100 és a stopper között"
+      ]
+    },
     {
       "versionCode": 3,
       "versionName": "1.1",
