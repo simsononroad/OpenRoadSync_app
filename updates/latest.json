@@ -1,17 +1,28 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6",
+  "versionCode": 10,
+  "versionName": "1.7",
   "date": "2026-12-04",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.6.apk",
-  "size": 5774769,
-  "sha256": "32e7e7d508ff195f88e0f41d5e53361b6e2a4eb8a67b2e3245f2d661a1cb0195",
+  "apk": "OpenRoadSync-1.7.apk",
+  "size": 5796663,
+  "sha256": "5e77815ad5b32764af3cd03e699cf2e2b12c8b2e93d03d9cb8d3ee25214e1fd5",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: keresés és áttekinthetőbb csoportok a beállításokban",
-    "Új: kilépés a telefon vezérlésből (visszalépés) kétszer vagy a telefonon az értesítésből"
+    "Új: béta kiadások",
+    "Új: Navigáció, Gyors indítás és 0-100 widget",
+    "Javítás: a gyors indító gombjai minden koppintásra lefutnak"
   ],
   "versions": [
+    {
+      "versionCode": 10,
+      "versionName": "1.7",
+      "date": "2026-12-04",
+      "notes": [
+        "Új: béta kiadások",
+        "Új: Navigáció, Gyors indítás és 0-100 widget",
+        "Javítás: a gyors indító gombjai minden koppintásra lefutnak"
+      ]
+    },
     {
       "versionCode": 8,
       "versionName": "1.6",
