@@ -1,19 +1,26 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4",
+  "versionCode": 7,
+  "versionName": "1.5",
   "date": "2026-12-04",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.4.apk",
-  "size": 5746557,
-  "sha256": "6a1c10edb2e7a9b1e0333e626a4d73a2e6d88ea0728f67f886b83583d6b045ab",
+  "apk": "OpenRoadSync-1.5.apk",
+  "size": 5760537,
+  "sha256": "535d62ca9f40c0642b6c46f0af8fd5468efd52949111289434a18c1f7895573e",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: parkolási hely – egy gombbal navigál a motorhoz",
-    "Új: kezdőképernyő-widgetek",
-    "Új: felugró ablakok kikapcsolhatók a motoron",
-    "Javítás: OsmAnd útvonal-rögzítés közben is a navigáció látszik"
+    "Új: a dashboard tudja a motor kijelzőjét mutatni, nagy betűkkel",
+    "Javítás: -"
   ],
   "versions": [
+    {
+      "versionCode": 7,
+      "versionName": "1.5",
+      "date": "2026-12-04",
+      "notes": [
+        "Új: a dashboard tudja a motor kijelzőjét mutatni, nagy betűkkel",
+        "Javítás: -"
+      ]
+    },
     {
       "versionCode": 6,
       "versionName": "1.4",
