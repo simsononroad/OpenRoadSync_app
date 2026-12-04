@@ -1,16 +1,30 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3",
-  "date": "2026-11-29",
+  "versionCode": 6,
+  "versionName": "1.4",
+  "date": "2026-12-04",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.3.apk",
-  "size": 5723262,
-  "sha256": "3a6dc999e986831f129066a019a892dd3869fdfa24c401f88faee81bffc9bc81",
+  "apk": "OpenRoadSync-1.4.apk",
+  "size": 5746557,
+  "sha256": "6a1c10edb2e7a9b1e0333e626a4d73a2e6d88ea0728f67f886b83583d6b045ab",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Javítás: bejövő hívásnál a motoron a névjegy neve látszik (Android 12+ alatt Ismeretlen volt)"
+    "Új: parkolási hely – egy gombbal navigál a motorhoz",
+    "Új: kezdőképernyő-widgetek",
+    "Új: felugró ablakok kikapcsolhatók a motoron",
+    "Javítás: OsmAnd útvonal-rögzítés közben is a navigáció látszik"
   ],
   "versions": [
+    {
+      "versionCode": 6,
+      "versionName": "1.4",
+      "date": "2026-12-04",
+      "notes": [
+        "Új: parkolási hely – egy gombbal navigál a motorhoz",
+        "Új: kezdőképernyő-widgetek",
+        "Új: felugró ablakok kikapcsolhatók a motoron",
+        "Javítás: OsmAnd útvonal-rögzítés közben is a navigáció látszik"
+      ]
+    },
     {
       "versionCode": 5,
       "versionName": "1.3",
