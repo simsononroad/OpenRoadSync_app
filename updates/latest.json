@@ -1,17 +1,26 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5",
+  "versionCode": 8,
+  "versionName": "1.6",
   "date": "2026-12-04",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.5.apk",
-  "size": 5760537,
-  "sha256": "535d62ca9f40c0642b6c46f0af8fd5468efd52949111289434a18c1f7895573e",
+  "apk": "OpenRoadSync-1.6.apk",
+  "size": 5774769,
+  "sha256": "32e7e7d508ff195f88e0f41d5e53361b6e2a4eb8a67b2e3245f2d661a1cb0195",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: a dashboard tudja a motor kijelzőjét mutatni, nagy betűkkel",
-    "Javítás: -"
+    "Új: keresés és áttekinthetőbb csoportok a beállításokban",
+    "Új: kilépés a telefon vezérlésből (visszalépés) kétszer vagy a telefonon az értesítésből"
   ],
   "versions": [
+    {
+      "versionCode": 8,
+      "versionName": "1.6",
+      "date": "2026-12-04",
+      "notes": [
+        "Új: keresés és áttekinthetőbb csoportok a beállításokban",
+        "Új: kilépés a telefon vezérlésből (visszalépés) kétszer vagy a telefonon az értesítésből"
+      ]
+    },
     {
       "versionCode": 7,
       "versionName": "1.5",
