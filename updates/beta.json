@@ -1,19 +1,29 @@
 {
-  "versionCode": 13,
-  "versionName": "1.8-beta.3",
+  "versionCode": 14,
+  "versionName": "1.8-beta.4",
   "date": "2026-12-09",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.8-beta.3.apk",
-  "size": 6407661,
-  "sha256": "54042ccf24453afed6e2bad49ba34a1b21a33726b0c46f240edf2de96f39dba0",
+  "apk": "OpenRoadSync-1.8-beta.4.apk",
+  "size": 6409185,
+  "sha256": "dc27d45c75102edb6d11f1c6a23af54d6b3346e62f778f24073d6cf4664b72ee",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: stílusok (Beállítások → Megjelenés), köztük az Üveg",
-    "Új: a widgetek a stílust követik, Üveg widgetek",
+    "Új: stílusok, köztük az Üveg valódi elmosással (Android 12+)",
+    "Új: a widgetek követik a stílust, Üveg widgetek",
     "Új: Útvonal-rögzítés fül a beállításokban"
   ],
   "beta": true,
   "versions": [
+    {
+      "versionCode": 14,
+      "versionName": "1.8-beta.4",
+      "date": "2026-12-09",
+      "notes": [
+        "Új: stílusok, köztük az Üveg valódi elmosással (Android 12+)",
+        "Új: a widgetek követik a stílust, Üveg widgetek",
+        "Új: Útvonal-rögzítés fül a beállításokban"
+      ]
+    },
     {
       "versionCode": 13,
       "versionName": "1.8-beta.3",
