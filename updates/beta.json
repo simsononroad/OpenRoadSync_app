@@ -1,19 +1,25 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8-beta.1",
+  "versionCode": 12,
+  "versionName": "1.8-beta.2",
   "date": "2026-12-09",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.8-beta.1.apk",
-  "size": 6361598,
-  "sha256": "103c9a84d65160b5be8885a6188849290e705c62f54157ff36c7c66de93a6eb1",
+  "apk": "OpenRoadSync-1.8-beta.2.apk",
+  "size": 6365886,
+  "sha256": "0138d9e08a9905059d214eddfa0e4b6ef1fce4e3a4bf2851f8e84cbfacc6bcd3",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: útvonal-rögzítés a motor indításakor, Utak oldal statisztikákkal és térképpel",
-    "Új: GPX export (OsmAnd / megosztás)",
-    "Változás: Nincs"
+    "Új: Beállítások → Útvonal-rögzítés fül: szünet hossza, „Várj tovább” időtartama, GPS frissítés, legrövidebb mentett út, értesítések"
   ],
   "beta": true,
   "versions": [
+    {
+      "versionCode": 12,
+      "versionName": "1.8-beta.2",
+      "date": "2026-12-09",
+      "notes": [
+        "Új: Beállítások → Útvonal-rögzítés fül: szünet hossza, „Várj tovább” időtartama, GPS frissítés, legrövidebb mentett út, értesítések"
+      ]
+    },
     {
       "versionCode": 11,
       "versionName": "1.8-beta.1",
