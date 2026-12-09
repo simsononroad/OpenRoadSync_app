@@ -1,18 +1,29 @@
 {
-  "versionCode": 16,
-  "versionName": "1.8-beta.6",
+  "versionCode": 17,
+  "versionName": "1.8-beta.7",
   "date": "2026-12-09",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.8-beta.6.apk",
-  "size": 6509226,
-  "sha256": "72917a383ee656b075dd022c2dd768eea05a487dc19a4531badcf458611ee5d1",
+  "apk": "OpenRoadSync-1.8-beta.7.apk",
+  "size": 6535890,
+  "sha256": "eb3000170fe259ec34269c1a7acecd2462babb90dd456b9ccf8aa29a162c198d",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: letisztult főképernyő, a többi menüpont a ☰ menüben",
-    "Új: új tankolás képernyő, a benzinkutat GPS alapján választja"
+    "Új: ☰ menü minden oldalon",
+    "Új: Tankolások oldal, több jármű a tankolásnaplóban",
+    "Gyorsabb benzinkút-választás új tankolásnál, a billentyűzet nem takarja a mezőket"
   ],
   "beta": true,
   "versions": [
+    {
+      "versionCode": 17,
+      "versionName": "1.8-beta.7",
+      "date": "2026-12-09",
+      "notes": [
+        "Új: ☰ menü minden oldalon",
+        "Új: Tankolások oldal, több jármű a tankolásnaplóban",
+        "Gyorsabb benzinkút-választás új tankolásnál, a billentyűzet nem takarja a mezőket"
+      ]
+    },
     {
       "versionCode": 16,
       "versionName": "1.8-beta.6",
