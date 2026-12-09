@@ -1,19 +1,31 @@
 {
-  "versionCode": 17,
-  "versionName": "1.8-beta.7",
+  "versionCode": 18,
+  "versionName": "1.8-beta.8",
   "date": "2026-12-09",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.8-beta.7.apk",
-  "size": 6535890,
-  "sha256": "eb3000170fe259ec34269c1a7acecd2462babb90dd456b9ccf8aa29a162c198d",
+  "apk": "OpenRoadSync-1.8-beta.8.apk",
+  "size": 6541270,
+  "sha256": "a9e9cf5091ba292b66a82efe5b825a350c5258d7b2da7f5fc465889b1f488d83",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: ☰ menü minden oldalon",
-    "Új: Tankolások oldal, több jármű a tankolásnaplóban",
-    "Gyorsabb benzinkút-választás új tankolásnál, a billentyűzet nem takarja a mezőket"
+    "Új: egyéni szünet-idő az útvonal-rögzítésnél",
+    "Új (kísérleti): Tankolás csempe a motor kijelzőjén",
+    "Új: ☰ menü minden oldalon, Tankolások oldal, több jármű",
+    "Gyorsabb benzinkút-választás, a billentyűzet nem takarja a mezőket"
   ],
   "beta": true,
   "versions": [
+    {
+      "versionCode": 18,
+      "versionName": "1.8-beta.8",
+      "date": "2026-12-09",
+      "notes": [
+        "Új: egyéni szünet-idő az útvonal-rögzítésnél",
+        "Új (kísérleti): Tankolás csempe a motor kijelzőjén",
+        "Új: ☰ menü minden oldalon, Tankolások oldal, több jármű",
+        "Gyorsabb benzinkút-választás, a billentyűzet nem takarja a mezőket"
+      ]
+    },
     {
       "versionCode": 17,
       "versionName": "1.8-beta.7",
