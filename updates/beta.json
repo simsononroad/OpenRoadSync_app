@@ -1,19 +1,29 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7-beta.1",
-  "date": "2026-12-04",
+  "versionCode": 11,
+  "versionName": "1.8-beta.1",
+  "date": "2026-12-09",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.7-beta.1.apk",
-  "size": 5796671,
-  "sha256": "d5ffea055ce8d1f326b3f306a98a56b78493afeb1535b89cf6d343f30b79a30d",
+  "apk": "OpenRoadSync-1.8-beta.1.apk",
+  "size": 6361598,
+  "sha256": "103c9a84d65160b5be8885a6188849290e705c62f54157ff36c7c66de93a6eb1",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: béta kiadások",
-    "Új: Navigáció, Gyors indítás és 0-100 widget",
-    "Javítás: a gyors indító gombjai minden koppintásra lefutnak"
+    "Új: útvonal-rögzítés a motor indításakor, Utak oldal statisztikákkal és térképpel",
+    "Új: GPX export (OsmAnd / megosztás)",
+    "Változás: Nincs"
   ],
   "beta": true,
   "versions": [
+    {
+      "versionCode": 11,
+      "versionName": "1.8-beta.1",
+      "date": "2026-12-09",
+      "notes": [
+        "Új: útvonal-rögzítés a motor indításakor, Utak oldal statisztikákkal és térképpel",
+        "Új: GPX export (OsmAnd / megosztás)",
+        "Változás: Nincs"
+      ]
+    },
     {
       "versionCode": 9,
       "versionName": "1.7-beta.1",
