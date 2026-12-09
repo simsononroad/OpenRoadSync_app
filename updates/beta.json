@@ -1,20 +1,27 @@
 {
-  "versionCode": 15,
-  "versionName": "1.8-beta.5",
+  "versionCode": 16,
+  "versionName": "1.8-beta.6",
   "date": "2026-12-09",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.8-beta.5.apk",
-  "size": 6486433,
-  "sha256": "d242c7443615bd893637456140385a68634d29e1651b17d03532961df3d0b3ca",
+  "apk": "OpenRoadSync-1.8-beta.6.apk",
+  "size": 6509226,
+  "sha256": "72917a383ee656b075dd022c2dd768eea05a487dc19a4531badcf458611ee5d1",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: Tankolásnapló Fuelio importtal, szervizemlékeztetők",
-    "Új: biztonsági mentés fájlba",
-    "Új: világos/sötét napnyugta vagy fényszenzor szerint",
-    "Új: parkolási fotó és jegyzet; útstatisztika összevetéssel, rekordokkal, GPX export egyben"
+    "Új: letisztult főképernyő, a többi menüpont a ☰ menüben",
+    "Új: új tankolás képernyő, a benzinkutat GPS alapján választja"
   ],
   "beta": true,
   "versions": [
+    {
+      "versionCode": 16,
+      "versionName": "1.8-beta.6",
+      "date": "2026-12-09",
+      "notes": [
+        "Új: letisztult főképernyő, a többi menüpont a ☰ menüben",
+        "Új: új tankolás képernyő, a benzinkutat GPS alapján választja"
+      ]
+    },
     {
       "versionCode": 15,
       "versionName": "1.8-beta.5",
