@@ -1,19 +1,29 @@
 {
-  "versionCode": 19,
-  "versionName": "1.8-beta.9",
+  "versionCode": 20,
+  "versionName": "1.8-beta.10",
   "date": "2026-12-10",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.8-beta.9.apk",
-  "size": 6554506,
-  "sha256": "38fa0a6734178be7dff8ab7f50bc7c9c709cf9932e1f0b303c77078844426705",
+  "apk": "OpenRoadSync-1.8-beta.10.apk",
+  "size": 6558415,
+  "sha256": "8442d988a550c07127b15be066b105a0a41de0ea8bc4c1b8dc91ad4f47c36c39",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új logó",
-    "Új: Táblák a Navigáció menüben – sebességkorlát, és mi jön előtted (lámpa, STOP, traffipax, átkelő, vasúti átjáró)",
-    "Túllépésnél figyelmeztetés a kijelzőn (! Most 115 km/h)"
+    "Új: a menük sorrendje ujjal húzva rendezhető",
+    "Új: sebességkorlát és a következő tábla az alsó sávban is (Beállítások → Navigáció)",
+    "Javítás: a Táblák csempén nem vágódik le a szöveg"
   ],
   "beta": true,
   "versions": [
+    {
+      "versionCode": 20,
+      "versionName": "1.8-beta.10",
+      "date": "2026-12-10",
+      "notes": [
+        "Új: a menük sorrendje ujjal húzva rendezhető",
+        "Új: sebességkorlát és a következő tábla az alsó sávban is (Beállítások → Navigáció)",
+        "Javítás: a Táblák csempén nem vágódik le a szöveg"
+      ]
+    },
     {
       "versionCode": 19,
       "versionName": "1.8-beta.9",
