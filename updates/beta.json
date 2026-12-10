@@ -1,20 +1,29 @@
 {
-  "versionCode": 18,
-  "versionName": "1.8-beta.8",
-  "date": "2026-12-09",
+  "versionCode": 19,
+  "versionName": "1.8-beta.9",
+  "date": "2026-12-10",
   "minSdk": 26,
-  "apk": "OpenRoadSync-1.8-beta.8.apk",
-  "size": 6541270,
-  "sha256": "a9e9cf5091ba292b66a82efe5b825a350c5258d7b2da7f5fc465889b1f488d83",
+  "apk": "OpenRoadSync-1.8-beta.9.apk",
+  "size": 6554506,
+  "sha256": "38fa0a6734178be7dff8ab7f50bc7c9c709cf9932e1f0b303c77078844426705",
   "signer": "f82e4743a82d8c998d7b0f99f497930db675fcb24822ef12e289df903b7d43cd",
   "notes": [
-    "Új: egyéni szünet-idő az útvonal-rögzítésnél",
-    "Új (kísérleti): Tankolás csempe a motor kijelzőjén",
-    "Új: ☰ menü minden oldalon, Tankolások oldal, több jármű",
-    "Gyorsabb benzinkút-választás, a billentyűzet nem takarja a mezőket"
+    "Új logó",
+    "Új: Táblák a Navigáció menüben – sebességkorlát, és mi jön előtted (lámpa, STOP, traffipax, átkelő, vasúti átjáró)",
+    "Túllépésnél figyelmeztetés a kijelzőn (! Most 115 km/h)"
   ],
   "beta": true,
   "versions": [
+    {
+      "versionCode": 19,
+      "versionName": "1.8-beta.9",
+      "date": "2026-12-10",
+      "notes": [
+        "Új logó",
+        "Új: Táblák a Navigáció menüben – sebességkorlát, és mi jön előtted (lámpa, STOP, traffipax, átkelő, vasúti átjáró)",
+        "Túllépésnél figyelmeztetés a kijelzőn (! Most 115 km/h)"
+      ]
+    },
     {
       "versionCode": 18,
       "versionName": "1.8-beta.8",
